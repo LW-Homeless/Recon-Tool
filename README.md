@@ -121,7 +121,7 @@ Para salir, ingresa `q` y presiona Enter, o presiona `Ctrl+C` en cualquier momen
 
 <div align="center">
 
-Hecho con ❤️ by **Homeless**
+Hecho con ❤️ por **Francisco Meneses**
 ⭐
 *Si esta herramienta te ha sido útil, considera darle una ⭐ en GitHub*
 
